@@ -1,16 +1,47 @@
-## Hi there 👋
+# 👋 Olá
 
-<!--
-**andresousa-code/andresousa-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profissional de IT com experiência prática em várias áreas, incluindo desenvolvimento, infraestrutura e cloud.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Desenvolvimento
+- C# (.NET, WPF, Blazor)
+- React Native com TypeScript (Expo)
+
+---
+
+## 🧰 Infraestrutura & Virtualização
+- Docker
+- Proxmox
+- VMware ESXi
+
+---
+
+## ☁️ Cloud & Microsoft
+- Azure
+- Exchange
+- SharePoint
+- Power Automate
+- Microsoft Teams
+
+---
+
+## 🗄️ Bases de Dados
+- SQL Server
+
+---
+
+## 🌐 Sistemas
+- Active Directory
+- Redes (conceitos gerais)
+
+---
+
+## 📊 Monitorização
+- Grafana
+
+---
+
+## 🚀 Foco atual
+- Desenvolvimento Mobile (React Native)
+- Criação de projetos práticos
